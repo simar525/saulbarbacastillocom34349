@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://tarjetas.barbacastillo.com/$1"
+ }
+  ]
+}
